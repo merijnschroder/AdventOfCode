@@ -61,6 +61,7 @@
         "tab.inactiveBackground": "#101022",
         "tab.inactiveForeground": "#cccccc",
         "tab.selectedBorderTop": "#00cc00",
+        "terminal.background": "#101022",
         "textLink.foreground": "#00cc00",
         "titleBar.activeBackground": "#101022",
         "titleBar.inactiveBackground": "#101022",
